@@ -1,0 +1,34 @@
+﻿@{
+    ViewData["Title"] = "Editar contatos.";
+}
+
+<div class="text-center">
+
+    <h1 class="display-4">Editar cadastro da moto</h1>
+
+</div>
+
+<form>
+    <div class="form-group">
+        <label for="nome">Modelo</label>
+        <input type="text" class="form-control" placeholder="Digite o modelo">
+
+    </div>
+
+    <div class="form-group">
+        <label for="e-mail">Ano</label>
+        <input type="text" class="form-control" placeholder="Digite o ano">
+
+    </div>
+
+    <div class="form-group">
+        <label for="celular">Placa</label>
+        <input type="text" class="form-control" placeholder="Digite a placa">
+
+    </div>
+    <br />
+    <button type="submit" class="btn btn-primary">Alterar</button>
+    <a class="btn btn-secondary" asp-controller="Contato" asp-action="Index" role="button">Voltar</a>
+</form>
+
+    
